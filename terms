@@ -1,0 +1,82 @@
+# Ark Breeder Bot – Terms of Service
+Last Updated: [11\20\25]
+
+By using Ark Breeder Bot (“the Bot”), you agree to the following Terms of Service.  
+If you do not agree, you must stop using the Bot.
+
+----------------------------------------
+## 1. Description of Service
+Ark Breeder Bot provides breeding-line tracking, personal tools, and optional premium features through Patreon.  
+The Bot is provided “as is” without guarantees of uptime, data permanence, or fitness for a particular purpose.
+
+----------------------------------------
+## 2. User Responsibilities
+By using the Bot, you agree that:
+- You will not attempt to exploit, reverse-engineer, or clone the Bot.
+- You will not use the Bot for illegal activities.
+- You will not automate usage in a way that harms performance or stability.
+- You will follow Discord’s Terms of Service and Community Guidelines.
+
+----------------------------------------
+## 3. Data Collected
+The Bot stores only the minimum data required to function, including:
+- Server IDs  
+- Breeding line data entered by users  
+- Patreon subscription status (if applicable)  
+- Referral partner assignments  
+- User IDs needed for premium verification  
+
+No personal identifying information (PII) other than Discord User IDs is ever stored.
+
+The Bot does **not**:
+- Read your server messages  
+- Access private channels  
+- Track users outside of Slash Command usage  
+
+----------------------------------------
+## 4. Premium Features
+Premium features are optional and provided through Patreon.  
+If your Patreon membership expires or is revoked:
+- Premium access may be removed automatically.
+- Premium-linked servers may revert to free-tier limits.
+
+Refunds are handled only through Patreon’s policies.
+
+----------------------------------------
+## 5. Referral Program
+Referral partners may earn commissions from users who subscribe to Premium using their referral code.  
+Commission amounts, payment schedules, and eligibility may change at any time.  
+Referral benefits are not guaranteed.
+
+----------------------------------------
+## 6. Availability & Uptime
+The Bot may experience downtime due to:
+- Maintenance  
+- Updates  
+- Hosting issues  
+- Third-party outages (Discord, Patreon, Cloudflare, etc.)
+
+No uptime guarantees are provided.
+
+----------------------------------------
+## 7. Limitation of Liability
+The owner/developer of Ark Breeder Bot is **not liable** for:
+- Loss of breeding data  
+- Loss of access to Premium  
+- Downtime or outages  
+- Misuse by server members  
+- Incorrect referral payouts due to user error  
+
+Your use of the Bot is at your own risk.
+
+----------------------------------------
+## 8. Modification of Terms
+The Bot owner may modify these Terms at any time.  
+Continued use of the Bot constitutes acceptance of updated Terms.
+
+----------------------------------------
+## 9. Contact
+For support or questions, contact:
+**Discord:** Zeppin Plays  
+**Support Server:** [https://discord.gg/GyWrUZp78u]
+
